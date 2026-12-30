@@ -1,0 +1,22 @@
+[Unit]
+Description=nibblx-tactical-node v1.3.1 daemon (tacticald)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/tacticald serve 127.0.0.1:9208
+Environment=TACTICAL_TIER_PATH=/var/lib/nibblx-tactical/cold_tier.siv
+Environment=TACTICAL_KEYSTORE_PATH=/var/lib/nibblx-tactical/node_identity.ks
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/nibblx-tactical
+ProtectHome=true
+LimitNOFILE=65536
+LimitMEMLOCK=64M
+
+[Install]
+WantedBy=multi-user.target

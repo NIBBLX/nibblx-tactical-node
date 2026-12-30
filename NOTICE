@@ -1,0 +1,18 @@
+nibblx-tactical-node v1.3.1
+Copyright (c) 2026 NIBBLX (India).
+All Rights Reserved.
+
+Licensed under the NIBBLX Source-Available Evaluation License v1.0
+(Restricted Evaluation & Non-Commercial Audit Only). See LICENSE for terms.
+
+This product consists of original, zero-dependency software
+developed by NIBBLX (0 third-party C/C++ libraries, 0 external Rust crates):
+- core-crypto: FIPS-203 ML-KEM-1024 (+ ACVP derand & Sec 7.2 ek check),
+               NIST SP 800-208 XMSS-SHA3-256 PQ Signatures, Keccak-f[1600],
+               NIBBLX-512 2-Pass SIV AEAD, POSIX mlock() RAM pinning
+- core-pir-search: 2-Shard Information-Theoretic XOR PIR + SQ8 Vector Search
+- core-ternary-ai: 3-Layer BitNet b1.58 QAT Ternary Edge-AI (12,608 params,
+                   zero float multiplies, SHA-256 weight integrity seal)
+- core-vm-fabric: NIBBLX FaultPlane 3-Tier Memory Fabric & Live QEMU Bridge
+- tacticald: Zero-Dependency std-only Rust Control Plane, SIV-Encrypted
+             Persistent Keystore (+ TPM 2.0 hook), Canonical BlackBox Audit Log

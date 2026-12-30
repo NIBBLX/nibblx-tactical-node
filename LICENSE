@@ -1,0 +1,74 @@
+NIBBLX SOURCE-AVAILABLE EVALUATION LICENSE
+Version 1.0 — Restricted Evaluation & Non-Commercial Audit License
+
+Copyright (c) 2026 NIBBLX (India).
+All Rights Reserved.
+
+1. PURPOSE AND SCOPE
+This license governs the use, compilation, inspection, and evaluation of the
+nibblx-tactical-node ("Software"), including all C++20 core engines
+(core-crypto, core-pir-search, core-ternary-ai, core-vm-fabric), the Rust
+control plane (tacticald), QAT training scripts, trained weights, deployment
+scripts, and accompanying documentation.
+
+2. PERMITTED USES (EVALUATION & AUDIT ONLY)
+Subject to strict compliance with all terms of this License, NIBBLX grants You
+a limited, non-exclusive, non-transferable, revocable, royalty-free right to:
+  (a) View, clone, compile, and execute the Software solely for non-commercial
+      security auditing, cryptographic verification (e.g., NIST FIPS-202/203
+      KAT/ACVP testing), academic study, or internal technical evaluation;
+  (b) Conduct proof-of-concept benchmarking and technical assessment by
+      authorized Indian defence, government, or R&D agencies (including DRDO,
+      iDEX, STQC, and Indian Armed Forces evaluation teams) prior to entering
+      into a formal procurement, TDF, or commercial licensing agreement.
+
+3. RESTRICTED & PROHIBITED USES
+Without a separate, prior written Commercial or Government Production License
+executed by an authorized representative of NIBBLX, You MUST NOT:
+  (a) Deploy, operate, or integrate the Software (or any derivative work) in
+      any production, operational, commercial, or revenue-generating system;
+  (b) Offer the Software or its capabilities as a managed service, SaaS,
+      cloud appliance, or embedded OEM hardware/software product;
+  (c) Distribute, sell, lease, sublicense, or transfer copies or modified
+      versions of the Software to any third party;
+  (d) Remove, obscure, or alter any copyright, trademark, NOTICE, SBOM, or
+      attribution headers contained within the Software.
+
+4. INTELLECTUAL PROPERTY & NO IMPLIED PATENT GRANT
+All title, ownership rights, trade secrets, and intellectual property rights in
+and to the Software remain exclusively with NIBBLX. Nothing in this License
+grants any express or implied patent license, trademark license, or right to
+use the "NIBBLX" name, logo, or brand marks except for accurate factual
+attribution.
+
+5. EXPORT CONTROL & STRATEGIC COMPLIANCE
+This Software implements strong post-quantum cryptographic algorithms
+(ML-KEM-1024, XMSS-SHA3-256, NIBBLX-512 SIV AEAD) and cyber-isolation systems.
+You are solely responsible for complying with all applicable Indian export
+control regulations (including SCOMET / Dual-Use guidelines under the Foreign
+Trade Policy of India) and any applicable local laws governing the export,
+re-export, import, or use of cryptographic software.
+
+6. COMMERCIAL & GOVERNMENT PRODUCTION LICENSING
+For operational defence deployment, DRDO TDF / iDEX integration, OEM licensing,
+custom hardware/TPM 2.0 certification, or enterprise support, contact NIBBLX
+to execute a formal Commercial or Government License Agreement.
+
+7. DISCLAIMER OF WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, OR OPERATIONAL FITNESS FOR
+MISSION-CRITICAL OR LIFE-SAFETY SYSTEMS.
+
+8. LIMITATION OF LIABILITY
+IN NO EVENT SHALL NIBBLX OR ITS AUTHORS BE LIABLE FOR ANY DIRECT, INDIRECT,
+INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING LOSS OF
+DATA, SYSTEM DOWNTIME, OR PROCUREMENT OF SUBSTITUTE GOODS) ARISING OUT OF THE
+USE OR INABILITY TO USE THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF
+SUCH DAMAGE.
+
+9. GOVERNING LAW & JURISDICTION
+This License shall be governed by and construed in accordance with the laws of
+India, without regard to conflict-of-law principles. Any dispute arising under
+this License shall be subject to the exclusive jurisdiction of the competent
+courts in India.

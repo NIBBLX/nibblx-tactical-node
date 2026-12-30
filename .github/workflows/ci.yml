@@ -1,0 +1,53 @@
+name: NIBBLX Tactical Node 6-Gate CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  six-gate-verification:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y build-essential g++ curl python3
+
+      - name: Gate 1 - core-crypto (Release + ASan/UBSan)
+        run: |
+          make -C core-crypto test
+          make -C core-crypto test-asan
+
+      - name: Gate 2 - core-pir-search (Release + ASan/UBSan)
+        run: |
+          make -C core-pir-search test
+          make -C core-pir-search test-asan
+
+      - name: Gate 3 - core-ternary-ai (Release + ASan/UBSan)
+        run: |
+          make -C core-ternary-ai test
+          make -C core-ternary-ai test-asan
+
+      - name: Gate 4 - core-vm-fabric (Release + ASan/UBSan + TSan + qemu-bridge)
+        run: |
+          make -C core-vm-fabric/engine-io test
+          make -C core-vm-fabric/engine-io test-asan
+          make -C core-vm-fabric/engine-io test-tsan
+          make -C core-vm-fabric/qemu-bridge
+
+      - name: Gate 5 - tacticald (Rust -D warnings + Unit Tests + Self-Test)
+        run: |
+          cd tacticald
+          RUSTFLAGS="-D warnings" cargo test --release
+          RUSTFLAGS="-D warnings" cargo build --release
+          ./target/release/tacticald self-test
+
+      - name: Gate 6 - Live Air-Gapped Reboot-Persistence E2E & Installer Dry-Run
+        run: |
+          sh deploy/verify_tactical_e2e.sh
+          sh deploy/install.sh --dry-run

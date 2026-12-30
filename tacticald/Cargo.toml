@@ -1,0 +1,15 @@
+[package]
+name = "tacticald"
+version = "1.3.1"
+edition = "2021"
+description = "Zero-dependency post-quantum edge node control plane (FIPS-203 ML-KEM-1024, XMSS-SHA3-256, 2-shard XOR-PIR, BitNet b1.58 QAT, SIV keystore)"
+license-file = "../LICENSE"
+
+[dependencies]
+# Zero external crates: 100% std-only air-gapped Rust binary linking C++20 NIBBLX cores.
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = "symbols"

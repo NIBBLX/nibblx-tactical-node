@@ -1,0 +1,230 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-30T00:56:11Z",
+    "component": {
+      "type": "application",
+      "bom-ref": "pkg:nibblx/nibblx-tactical-node@1.3.1",
+      "name": "nibblx-tactical-node",
+      "version": "1.3.1",
+      "supplier": {
+        "name": "NIBBLX (India)"
+      },
+      "licenses": [
+        {
+          "license": {
+            "id": "LicenseRef-NIBBLX-Evaluation-1.0"
+          }
+        }
+      ]
+    },
+    "properties": [
+      {
+        "name": "nibblx:third_party_crates",
+        "value": "0"
+      },
+      {
+        "name": "nibblx:third_party_c_libs",
+        "value": "0"
+      },
+      {
+        "name": "nibblx:air_gapped_cdn_assets",
+        "value": "0"
+      },
+      {
+        "name": "toolchain:g++",
+        "value": "g++ (Debian 12.2.0-14+deb12u1) 12.2.0"
+      },
+      {
+        "name": "toolchain:rustc",
+        "value": "rustc 1.102.0-nightly (2c3183f9c 2026-12-15)"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:nibblx/core-crypto@1.3.1",
+      "name": "core-crypto",
+      "version": "1.3.1",
+      "supplier": {
+        "name": "NIBBLX (India)"
+      },
+      "licenses": [
+        {
+          "license": {
+            "id": "LicenseRef-NIBBLX-Evaluation-1.0"
+          }
+        }
+      ],
+      "description": "Zero-dep C++20 FIPS-203 ML-KEM-1024 + FIPS-202 SHA3 + NIBBLX-512 SIV AEAD",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "34314b145c61621fa4b63d4ff748a4a2b4ac37d6320baa35d240e63a400cac8d"
+        }
+      ],
+      "properties": [
+        {
+          "name": "nibblx:external_dependencies",
+          "value": "0"
+        },
+        {
+          "name": "nibblx:source_files_count",
+          "value": "4"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:nibblx/core-pir-search@1.3.1",
+      "name": "core-pir-search",
+      "version": "1.3.1",
+      "supplier": {
+        "name": "NIBBLX (India)"
+      },
+      "licenses": [
+        {
+          "license": {
+            "id": "LicenseRef-NIBBLX-Evaluation-1.0"
+          }
+        }
+      ],
+      "description": "Zero-dep C++20 2-Shard Information-Theoretic XOR PIR + SQ8 Search",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4b6fcc4aa97c013e617710180021eb57bbc41a7894952994c98b7f3c85fa7818"
+        }
+      ],
+      "properties": [
+        {
+          "name": "nibblx:external_dependencies",
+          "value": "0"
+        },
+        {
+          "name": "nibblx:source_files_count",
+          "value": "4"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:nibblx/core-ternary-ai@1.3.1",
+      "name": "core-ternary-ai",
+      "version": "1.3.1",
+      "supplier": {
+        "name": "NIBBLX (India)"
+      },
+      "licenses": [
+        {
+          "license": {
+            "id": "LicenseRef-NIBBLX-Evaluation-1.0"
+          }
+        }
+      ],
+      "description": "Zero-dep C++20 1.58-Bit Bit-Packed Ternary Edge-AI Engine",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "db2b937f69a22497b2becceaa8c844d39f596358c2b3a772b29aaf442b5d3076"
+        }
+      ],
+      "properties": [
+        {
+          "name": "nibblx:external_dependencies",
+          "value": "0"
+        },
+        {
+          "name": "nibblx:source_files_count",
+          "value": "5"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:nibblx/core-vm-fabric@1.3.1",
+      "name": "core-vm-fabric",
+      "version": "1.3.1",
+      "supplier": {
+        "name": "NIBBLX (India)"
+      },
+      "licenses": [
+        {
+          "license": {
+            "id": "LicenseRef-NIBBLX-Evaluation-1.0"
+          }
+        }
+      ],
+      "description": "Zero-dep C++20 FaultPlane 3-Tier Memory Fabric + Live QEMU Bridge",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f6012624497c1d688d43e9c1eec5775e744e161da66471959b5ad0052442bdf5"
+        }
+      ],
+      "properties": [
+        {
+          "name": "nibblx:external_dependencies",
+          "value": "0"
+        },
+        {
+          "name": "nibblx:source_files_count",
+          "value": "13"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "pkg:nibblx/tacticald@1.3.1",
+      "name": "tacticald",
+      "version": "1.3.1",
+      "supplier": {
+        "name": "NIBBLX (India)"
+      },
+      "licenses": [
+        {
+          "license": {
+            "id": "LicenseRef-NIBBLX-Evaluation-1.0"
+          }
+        }
+      ],
+      "description": "Zero-dep std-only Rust Control Plane Daemon",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "220c78fe6d9f2f795d9eded27cf4e7b15c4c161dafbe8142946b13cc7db2e168"
+        }
+      ],
+      "properties": [
+        {
+          "name": "nibblx:external_dependencies",
+          "value": "0"
+        },
+        {
+          "name": "nibblx:source_files_count",
+          "value": "11"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:nibblx/tacticald@1.3.1",
+      "dependsOn": [
+        "pkg:nibblx/core-crypto@1.3.1",
+        "pkg:nibblx/core-pir-search@1.3.1",
+        "pkg:nibblx/core-ternary-ai@1.3.1",
+        "pkg:nibblx/core-vm-fabric@1.3.1"
+      ]
+    }
+  ],
+  "properties": [
+    {
+      "name": "nibblx:audited_source_files",
+      "value": "37"
+    }
+  ]
+}

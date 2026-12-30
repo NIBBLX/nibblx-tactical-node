@@ -1,0 +1,11 @@
+build/
+target/
+*.o
+*.a
+*.ks
+*.ks.tmp
+*.tier
+*.log
+__pycache__/
+*.pyc
+.DS_Store
